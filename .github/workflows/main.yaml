@@ -15,7 +15,7 @@ jobs:
     
       - name: Download release asset
         env:
-          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}  
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN_NEW }}  
         run: |
           # Download the exe from the latest release
           gh release download --pattern "MunimApp.exe" --dir ./downloaded_asset
